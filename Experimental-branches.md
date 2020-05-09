@@ -1,6 +1,6 @@
 Experimental branches are branches where new functionality is being developed and tested.
 
-## Experimental branch statuses
+## Experimental branch states
 * `active` - this branch is currently in development.
 * `testing` - development of this branch has been ended, now testing and looking for bugs.
 * `getting ready to merge` - a PR has opened, this branch will be merged into `master` soon.
