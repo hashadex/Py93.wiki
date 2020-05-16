@@ -1,5 +1,5 @@
-Py93 currently has **4** releases.
-**v1.1.2** is the latest and the latest stable release.
+Py93 currently has **5** releases.
+**v1.1.2.1** is the latest and the latest stable release.
 
 ## Releases table (from newest to oldest)
 |Version |Brython version|Stable?|Release date|What's New                                                         |
