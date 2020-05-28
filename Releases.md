@@ -2,6 +2,7 @@ Py93 currently has **5** releases.
 **v1.1.2.1** is the latest and the latest stable release.
 
 ## Releases table (from newest to oldest)
+
 |Version |Brython version|Stable?|Release date|What's New                                                         |
 |:-------|:--------------|:------|:-----------|:------------------------------------------------------------------|
 |v1.1.2.1|3.8.8          |**Yes**|May 14, 2020|Bugfix                                                             |

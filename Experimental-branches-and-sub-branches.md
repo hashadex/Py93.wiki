@@ -22,4 +22,3 @@ Experimental sub-branches are branches that were created from experimental branc
 The format of experimental branches names is `experimental-#-*` where `#` is a number of experiment and `*` is a title of experimental sub-branch.
 
 Example name for experimental sub-branch: `experimental-2-sdk`.
-
