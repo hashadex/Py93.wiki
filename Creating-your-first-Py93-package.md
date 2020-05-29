@@ -33,13 +33,13 @@ So, let's create a GitHub repository!
 
 I will call my repository "py93-tutorpackage"
 
-<!--- Insert image here -->
+![Creating a GitHub repository](https://raw.githubusercontent.com/hasha2982/Py93/0be605669b2380e87498c9523a738a8aef420696/assets/img/wiki-creating-github-repo.png)
 
 ### Cloning repository to computer
 
 Then, I need to clone my repository to computer.
 
-<!--- Insert image here -->
+![Cloning the repository using GitHub Desktop](https://raw.githubusercontent.com/hasha2982/Py93/0be605669b2380e87498c9523a738a8aef420696/assets/img/wiki-ghd-cloning.png)
 
 ### Opening repository in VS Code
 
@@ -186,6 +186,6 @@ Now go to your repository on GitHub, view JSON package file, copy the URL of JSO
 
 It should look like that:
 
-<!--- Insert image here -->
+![raw.githack.com](https://raw.githubusercontent.com/hasha2982/Py93/0be605669b2380e87498c9523a738a8aef420696/assets/img/wiki-githack.png)
 
 Then, you can put the one of URLs in your repository's README.
